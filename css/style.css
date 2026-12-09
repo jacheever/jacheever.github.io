@@ -34,3 +34,11 @@ body {
     margin: 60px auto;
     padding: 0 25px;
 }
+
+@font-face {
+    font-family: "JacobType";
+    src: url("../fonts/jacobtypeface.ttf") format("truetype");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
