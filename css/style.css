@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background: #fafafa;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 18px;
+    border-bottom: 1px solid #ddd;
+    background: white;
+}
+
+.navbar a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #0077cc;
+}
+
+.content {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
