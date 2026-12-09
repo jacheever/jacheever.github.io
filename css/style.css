@@ -1,13 +1,17 @@
+@font-face {
+    font-family: "JacobType";
+    src: url("../fonts/jacobtypeface.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-    color: #222;
-    background: #fafafa;
+    font-family: "JacobType", sans-serif;
 }
 
 .navbar {
@@ -35,10 +39,3 @@ body {
     padding: 0 25px;
 }
 
-@font-face {
-    font-family: "JacobType";
-    src: url("../fonts/jacobtypeface.ttf") format("truetype");
-    font-weight: bold;
-    font-style: normal;
-    font-display: swap;
-}
