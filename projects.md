@@ -19,9 +19,9 @@ Many of the projects I am proudest of I am unable to share publically due class 
 - [Safety - Renesas Naka Factory Fire: A Case Study]( {{ '/documents/Case_Study_Presentation.pdf' | relative_url }} )
 - [Plant Design - Super Sludge Biomethane]( {{ '/documents/Plant_Design_Written_Report.pdf' | relative_url }} )
 - [Transport Phenomina - Surface-Stretch Model: Application to Forming Drops ]( {{ '/documents/Chem_En_533_Final_Report_Jacob_Cheever.pdf' | relative_url }} )
-- [Presentation - Refining Crystal Structures with Computational ssNMR] ( {{ '/documents/Technical_Presentation_on_Docetaxel.pdf' | relative_url }} )
+- [Presentation - Refining Crystal Structures with Computational ssNMR]( {{ '/documents/Technical_Presentation_on_Docetaxel.pdf' | relative_url }} )
 - [Fluids - The Ultimate Pumping System for frequent-use restroom facilities]( {{ '/documents/Fluids_Project_Report.pdf' | relative_url }} )
-- [Optimization - Hand Pump Networks] ( {{ '/documents/Optimization_575_Report.pdf' | relative_url }} )
+- [Optimization - Hand Pump Networks]( {{ '/documents/Optimization_575_Report.pdf' | relative_url }} )
 
 
 ## Personal Projects
