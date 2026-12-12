@@ -6,7 +6,7 @@ tags: projects
 ---
 
 ## Summary
-Many of the projects I am proudest of I am unable to share publically due class honor code policies or the proprietary nature of my work projects. A selection of my favorites from what I can share are seen below. Note: Many of these projects were done in collaboration with classmates or teamates, I am deeply indebted to those I worked with for their excellent contributions. 
+Many of the projects I am most proud of are ones I am unable to share publically due class honor code policies or the proprietary nature of my work projects. A selection of my favorites from those I can share are seen below. Note: Many of these projects were done in collaboration with classmates or teamates, I am deeply indebted to those I worked with for their excellent contributions. 
 
 ## Georgia Tech
 
@@ -23,7 +23,8 @@ Many of the projects I am proudest of I am unable to share publically due class 
 - [Fluids - The Ultimate Pumping System for frequent-use restroom facilities]( {{ '/documents/Fluids_Project_Report.pdf' | relative_url }} )
 - [Optimization - Hand Pump Networks]( {{ '/documents/Optimization_575_Report.pdf' | relative_url }} )
 
-
 ## Personal Projects
+- [Reimplementation of Base Set of Dominion](https://github.com/jacheever/jacob_dominion)
+- [Work Towards Election Analytics](https://github.com/jacheever/election_sim)
 
 ## Work Projects
