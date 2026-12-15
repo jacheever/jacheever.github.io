@@ -8,7 +8,7 @@ tags: library read_list
 
 # My Reading Library
 
-A collection of books I've read for enjoyment and learning.
+A list of all the books I have read since around 2022. 
 
 <div class="library-controls">
     <button id="sort-default" class="active" onclick="sortLibrary('default')">
