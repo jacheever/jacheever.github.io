@@ -1,8 +1,8 @@
 
 ---
 layout: default
-title: Library
-permalink: /library/
+title: Reading
+permalink: /reading/
 tags: library read_list
 ---
 
